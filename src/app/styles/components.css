@@ -15,10 +15,14 @@
   }
 }
 
-.section-sub-heading {
-  @apply uppercase tracking-[10%] text-xs sm:text-sm text-muted-foreground font-semibold;
-}
+.section-header {
+  @apply space-y-2 sm:space-y-4;
 
-.section-heading {
-  @apply text-5xl;
+  .section-sub-heading {
+    @apply uppercase tracking-[10%] text-xs sm:text-sm text-muted-foreground font-semibold;
+  }
+
+  .section-heading {
+    @apply text-5xl;
+  }
 }

@@ -1,30 +1,18 @@
 import { ProjectCard } from "./project-card";
-import Button from "@/components/ui/button";
-
-import { ArrowRight } from "lucide-react";
 
 import { projects } from "@/data/projects.data";
 
 export function ProjectsSection() {
   return (
     <section
-      className="bg-background relative z-10 px-6 sm:px-12 py-16 flex flex-col gap-16"
-      id="work"
+      className="bg-background max-w-400 mx-auto relative z-1 px-4 py-18 flex flex-col items-center gap-18"
+      id="projects"
     >
-      <div className="flex items-center justify-between">
-        <div className="space-y-2 sm:space-y-4">
-          <p className="section-sub-heading">featured work</p>
-          <h2 className="section-heading">Projects</h2>
-        </div>
+      <h2 className="text-size-display text-muted-foreground">Selected Work</h2>
 
-        <Button href="/projects" className="max-md:hidden">
-          See all Projects <ArrowRight />
-        </Button>
-      </div>
-
-      <div className="flex flex-col">
+      <div className="flex flex-col w-full">
         {projects.map((project, index) => (
-          <ProjectCard key={index} index={index} project={project} />
+          <ProjectCard key={project.id} index={index} project={project} />
         ))}
       </div>
     </section>
