@@ -34,6 +34,7 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-width: none;
 }
 
 body {
@@ -50,15 +51,20 @@ body {
   color: var(--foreground);
   font-family: var(--font-body);
   line-height: 1.5;
+  font-weight: 300;
 
   h1,
   h2,
   h3 {
     font-family: var(--font-heading);
     line-height: 1.4;
+  }
 
-    &.text-size-display {
-      font-size: clamp(30px, 9.75vw, 150px);
-    }
+  .text-size-display {
+    --min: 58px;
+
+    font-size: clamp(var(--min), 9.75vw, 150px);
+
+    @apply max-md:text-center;
   }
 }
